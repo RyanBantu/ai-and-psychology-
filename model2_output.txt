@@ -1,0 +1,280 @@
+
+========================================================================
+1. DATA
+========================================================================
+File: same and opposite sex harassment clean data.sav
+Rows (participants): 421   Columns: 116
+
+All columns (name | label):
+  country | Please indicate your country of residence:
+  Duration__in_seconds_ | Duration (in seconds)
+  durationAv | 
+  RecordedDate | Recorded Date
+  consent | PARTICIPANT CONSENT FORM  Sexual Attitudes and Experiences      Name and Contact details o
+  age | Please indicate your age
+  sex | Please indicate your biological sex - Selected Choice
+  sex_TEXT | Please indicate your biological sex - Other - Text
+  gender | Please indicate your gender - Selected Choice
+  gender_TEXT | Please indicate your gender - Other - Text
+  SexOrientation | Please indicate your sexual orientation - Selected Choice
+  SexOrientation_TEXT | Please indicate your sexual orientation - Other (please specify) - Text
+  Ethnicity | Please indicate your ethnic/racial background - Selected Choice
+  Ethnicity_TEXT | Please indicate your ethnic/racial background - Other (please specify) - Text
+  RelationshipStatus | Please indicate your relationship status - Selected Choice
+  RelationshipStatus_TEXT | Please indicate your relationship status - Other (please specify) - Text
+  Attractiveness | Compared to my peers, I consider myself to be:
+  Qualifications | Please indicate your highest level of qualification
+  Student_status | Are you a current student?
+  Emploment_status | Are you currently employed?
+  economic_status | Please indicate your social/economic status:
+  Aggregate_Sociosexuality | 
+  Sociosexual_Attitude | SO-A
+  Sociosexual_Behaviour | SO_B
+  Sociosexual_Desire | SO_D
+  Porn_Index | 
+  RMA | RMA
+  HostileSexism_ToWomen | HS-F
+  HostileSexism_ToMen | HS-M
+  SH_fromMen | 
+  SH_fromWomen | 
+  SH_ofMen | 
+  SH_ofWomen | 
+  SHengagement_sameSex | SHeng_same
+  SHengagement_oppositeSex | SHeng_opp
+  SHexperience_sameSex | SHexp_same
+  SHexperience_oppositeSex | SHexp_opp
+  sociosexuality1 | With how many different partners have you had sex within the past 12 months?
+  sociosexuality2 | With how many different partners have you had sexual intercourse on one and only one occas
+  sociosexuality3 | With how many different partners have you had sexual intercourse without having an interes
+  sociosexuality4 | Sex without love is Ok.
+  sociosexuality5 | I can imagine myself being comfortable and enjoying "casual" sex with different partners.
+  sociosexuality6 | I do not want to have sex with a person until I am sure that we will have a long-term, ser
+  sociosexuality7 | How often do you have fantasies about having sex with someone you are not in a committed r
+  sociosexuality8 | How often do you experience sexual arousal when you are in contact with someone you are no
+  sociosexuality9 | In everyday life, how often do you have spontaneous fantasies about having sex with someon
+  PornIndex_exposure1 | Have you used/been exposed to any of the following in the past year? - Erotica
+  PornIndex_exposure2 | Have you used/been exposed to any of the following in the past year? - X-rated/soft-core p
+  PornIndex_exposure3 | Have you used/been exposed to any of the following in the past year? - XXX-rated/hard-core
+  PornIndex_exposure4 | Have you used/been exposed to any of the following in the past year? - Violent porn
+  Total_pornExposure | 
+  PornIndex_frequency1 | How frequently do you use/are you exposed to each of the following - Erotica
+  PornIndex_frequency2 | How frequently do you use/are you exposed to each of the following - X-rate/soft-core porn
+  PornIndex_frequency3 | How frequently do you use/are you exposed to each of the following - XXX-rated/hard-core p
+  PornIndex_frequency4 | How frequently do you use/are you exposed to each of the following - Violent porn
+  Total_pornFrequency | 
+  RMA_1 | The following questions are of a sensitive and sexual nature, regarding rape beliefs. Plea
+  RMA_2 | The following questions are of a sensitive and sexual nature, regarding rape beliefs. Plea
+  RMA_3 | The following questions are of a sensitive and sexual nature, regarding rape beliefs. Plea
+  RMA_4 | The following questions are of a sensitive and sexual nature, regarding rape beliefs. Plea
+  RMA_5 | The following questions are of a sensitive and sexual nature, regarding rape beliefs. Plea
+  RMA_6 | The following questions are of a sensitive and sexual nature, regarding rape beliefs. Plea
+  RMA_7 | The following questions are of a sensitive and sexual nature, regarding rape beliefs. Plea
+  RMA_8 | The following questions are of a sensitive and sexual nature, regarding rape beliefs. Plea
+  hostileSexism_1 | As a reminder, there are no right or wrong answers and all data will be 100% anonymous. Pl
+  hostileSexism_2 | As a reminder, there are no right or wrong answers and all data will be 100% anonymous. Pl
+  hostileSexism_3 | As a reminder, there are no right or wrong answers and all data will be 100% anonymous. Pl
+  hostileSexism_4 | As a reminder, there are no right or wrong answers and all data will be 100% anonymous. Pl
+  hostileSexism_5 | As a reminder, there are no right or wrong answers and all data will be 100% anonymous. Pl
+  hostileSexism_6 | As a reminder, there are no right or wrong answers and all data will be 100% anonymous. Pl
+  hostileSexism_7 | As a reminder, there are no right or wrong answers and all data will be 100% anonymous. Pl
+  hostileSexism_8 | As a reminder, there are no right or wrong answers and all data will be 100% anonymous. Pl
+  SHCI_eng_1_1 | Eng slut, loose etc same-sex
+  SHCI_eng_1_2 | Eng slut, loose etc op-sex
+  SHCI_eng_2_1 | Eng gay, dyke etc same-sex
+  SHCI_eng_2_2 | Eng gay, dyke etc op-sex
+  SHCI_eng_3_1 | Eng prick, bitch etc same-sex
+  SHCI_eng_3_2 | Eng prick, bitch etx op-sex
+  SHCI_eng_4_1 | Eng debasing body/looks same-sex
+  SHCI_eng_4_2 | Eng debasing body/looks op-sex
+  SHCI_eng_5_1 | Eng shown sexual pic same-sex
+  SHCI_eng_5_2 | Eng shown sexual pics op-sex
+  SHCI_eng_6_1 | Eng sexual rumours same-sex
+  SHCI_eng_6_2 | Eng sexual rumours op-sex
+  SHCI_eng_7_1 | Eng distribute nude pic same-sex
+  SHCI_eng_7_2 | Eng distribute nude pic op-sex
+  SHCI_eng_8_1 | Eng sent sexu al media, same sex
+  SHCI_eng_8_2 | Eng send sexual media, op-sex
+  SHCI_eng_9_1 | Eng sexual requests same-sex
+  SHCI_eng_9_2 | Eng sexual requests op-sex
+  SHCI_exp_1_1 | Exp slut, loose etc same-sex
+  SHCI_exp_1_2 | Exp slut, loose etc op-sex
+  SHCI_exp_2_1 | Exp gay, dyke etc same-sex
+  SHCI_exp_2_2 | Exp gay, dyke etc op-sex
+  SHCI_exp_3_1 | Exp prick, bitch etc same-sex
+  SHCI_exp_3_2 | Exp prick, bitch etx op-sex
+  SHCI_exp_4_1 | Exp debasing body/looks same-sex
+  SHCI_exp_4_2 | Exp debasing body/looks op-sex
+  SHCI_exp_5_1 | Exp shown sexual pic same-sex
+  SHCI_exp_5_2 | Exp shown sexual pics op-sex
+  SHCI_exp_6_1 | Exp sexual rumours same-sex
+  SHCI_exp_6_2 | Exp sexual rumours op-sex
+  SHCI_exp_7_1 | Exp distribute nude pic same-sex
+  SHCI_exp_7_2 | Exp distribute nude pic op-sex
+  SHCI_exp_8_1 | Exp sent sexual media same sex
+  SHCI_exp_8_2 | Exp send sexual media op-sex
+  SHCI_exp_9_1 | Exp sexual requests same-sex
+  SHCI_exp_9_2 | Exp sexual requests op-sex
+  Derogation_sameSex_victim | Derog_exp_same
+  Derogation_oppositeSex_victim | Derog_exp_opp
+  Derogation_oppositeSex_perp | Derog_eng_opp
+  Derogation_sameSex_perp | Derog_eng_same
+  Solicitation_sameSex_perp | Solic_eng_same
+  Soliciation_oppositeSex_perp | Solic_eng_opp
+  Solicitation_oppositeSex_victim | Solic_exp_opp
+  Solicitation_sameSex_victim | Solic_exp_same
+
+Sex coding: {1.0: 'Male', 2.0: 'Female', 3.0: 'Other'}
+sex
+Female    244
+Male      177
+
+Scale scoring (rebuilt from items vs stored column, max abs difference):
+  D    = SUM of 4 items   vs Derogation_oppositeSex_perp  max diff = 0
+  H    = MEAN of 4 items  vs HostileSexism_ToWomen        max diff = 0
+  SOI  = MEAN of 9 items  vs Aggregate_Sociosexuality     max diff = 0
+
+========================================================================
+2. SAMPLE
+========================================================================
+Male participants: 177; after dropping missing D/H/SOI: 177 (0 dropped)
+
+========================================================================
+3. DESCRIPTIVES (men)
+========================================================================
+     count   mean    std    min    25%    50%    75%  max   skew
+D    177.0  0.910  1.046  0.000  0.000  1.000  1.000  4.0  0.996
+H    177.0  2.496  1.216  1.000  1.500  2.500  3.250  6.0  0.720
+SOI  177.0  4.453  1.604  1.222  3.222  4.333  5.444  9.0  0.346
+
+Distribution of D (number of derogation behaviours toward women):
+D
+0.0    81
+1.0    52
+2.0    26
+3.0    15
+4.0     3
+
+Pearson correlations (p-values in brackets):
+                 D              H            SOI
+D                1  0.369 [0.000]  0.127 [0.093]
+H    0.369 [0.000]              1  0.117 [0.121]
+SOI  0.127 [0.093]  0.117 [0.121]              1
+
+Spearman correlations (robust to D being a skewed count):
+         D      H    SOI
+D    1.000  0.369  0.128
+H    0.369  1.000  0.027
+SOI  0.128  0.027  1.000
+
+========================================================================
+4. OLS WITH HC3 ROBUST SEs:  D ~ Hc + SOIc + Hc:SOIc
+========================================================================
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      D   R-squared:                       0.149
+Model:                            OLS   Adj. R-squared:                  0.134
+Method:                 Least Squares   F-statistic:                     10.59
+Date:                Sun, 06 Dec 2026   Prob (F-statistic):           1.98e-06
+Time:                        19:05:31   Log-Likelihood:                -244.38
+No. Observations:                 177   AIC:                             496.8
+Df Residuals:                     173   BIC:                             509.5
+Df Model:                           3                                         
+Covariance Type:                  HC3                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      0.9173      0.075     12.246      0.000       0.770       1.064
+Hc             0.3259      0.061      5.326      0.000       0.206       0.446
+SOIc           0.0685      0.050      1.383      0.167      -0.029       0.166
+Hc:SOIc       -0.0338      0.031     -1.104      0.269      -0.094       0.026
+==============================================================================
+Omnibus:                       21.943   Durbin-Watson:                   2.216
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               25.949
+Skew:                           0.883   Prob(JB):                     2.32e-06
+Kurtosis:                       3.631   Cond. No.                         2.51
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+
+Standardised coefficients (all variables z-scored, HC3):
+            beta      p
+Intercept  0.007  0.918
+H          0.379  0.000
+SOI        0.105  0.167
+H:SOI     -0.063  0.269
+
+========================================================================
+5. PARTIAL DERIVATIVES (simple slopes)
+========================================================================
+dD/dH   = b1 + b3*SOIc      dD/dSOI = b2 + b3*Hc
+(SOI mean = 4.453, SD = 1.604;  H mean = 2.496, SD = 1.216)
+                           estimate     SE      p  CI_low  CI_high
+derivative                                                        
+dD/dH at low SOI (-1 SD)      0.380  0.085  0.000   0.214    0.546
+dD/dH at average SOI          0.326  0.061  0.000   0.206    0.446
+dD/dH at high SOI (+1 SD)     0.272  0.072  0.000   0.131    0.413
+dD/dSOI at average H          0.068  0.050  0.167  -0.029    0.166
+
+========================================================================
+6. ASSUMPTION CHECKS
+========================================================================
+Skewness of D = 0.988;  % of men with D = 0: 45.8%
+Residual skewness = 0.883, kurtosis (excess) = 0.631
+Shapiro-Wilk on residuals: W = 0.946, p = 0.0000
+Breusch-Pagan heteroscedasticity: LM = 5.38, p = 0.1461 (HC3 SEs are used regardless)
+VIFs: Hc=1.09, SOIc=1.10, inter=1.18
+Max Cook's distance = 0.089 (cases > 4/n: 12)
+Saved residual plots -> model2_residuals.png
+
+D heavily skewed or mostly zeros? YES (rule: |skew| > 1 or > 40% zeros)
+
+========================================================================
+6b. LOGISTIC MODEL: any derogation (D > 0) ~ Hc + SOIc + Hc:SOIc
+========================================================================
+Men reporting any derogation: 96 / 177 (54.2%)
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:                   anyD   No. Observations:                  177
+Model:                          Logit   Df Residuals:                      173
+Method:                           MLE   Df Model:                            3
+Date:                Sun, 06 Dec 2026   Pseudo R-squ.:                 0.07855
+Time:                        19:05:32   Log-Likelihood:                -112.46
+converged:                       True   LL-Null:                       -122.05
+Covariance Type:                  HC1   LLR p-value:                 0.0002516
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      0.2147      0.162      1.326      0.185      -0.103       0.532
+Hc             0.5603      0.150      3.735      0.000       0.266       0.854
+SOIc           0.1527      0.106      1.444      0.149      -0.054       0.360
+Hc:SOIc       -0.0272      0.073     -0.372      0.710      -0.170       0.116
+==============================================================================
+
+Odds ratios (per 1-point increase, other predictor at its mean):
+              OR  CI_low  CI_high      p
+Intercept  1.240   0.902    1.703  0.185
+Hc         1.751   1.305    2.350  0.000
+SOIc       1.165   0.947    1.433  0.149
+Hc:SOIc    0.973   0.843    1.123  0.710
+
+Average marginal effects (change in probability per 1 point, incl. interaction):
+  Hostile sexism  AME = 0.125  SE = 0.029  95% CI [0.069, 0.181]  p = 0.0000
+  Sociosexuality  AME = 0.035  SE = 0.024  95% CI [-0.012, 0.081]  p = 0.1412
+
+Comparison of OLS (count 0-4) and logistic (any vs none):
+           OLS_b  OLS_p  Logit_logOR  Logit_p  same_sign
+Intercept  0.917  0.000        0.215    0.185       True
+Hc         0.326  0.000        0.560    0.000       True
+SOIc       0.068  0.167        0.153    0.149       True
+Hc:SOIc   -0.034  0.269       -0.027    0.710       True
+
+Logit: slope of H (log-odds) at low/avg/high SOI:
+   low SOI: log-odds slope = 0.604 (OR = 1.83), p = 0.0045
+   avg SOI: log-odds slope = 0.560 (OR = 1.75), p = 0.0002
+  high SOI: log-odds slope = 0.517 (OR = 1.68), p = 0.0018
+
+========================================================================
+7. PLOT
+========================================================================
+Saved -> model2_plot.png

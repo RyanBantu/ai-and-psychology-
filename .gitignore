@@ -1,0 +1,7 @@
+.venv/
+node_modules/
+dist/
+.DS_Store
+*.sav
+.claude/
+__pycache__/
