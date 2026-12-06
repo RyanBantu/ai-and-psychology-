@@ -4,6 +4,8 @@ A regression analysis of whether **hostile sexism** and **sociosexuality** predi
 self-reported verbal derogation of women, with a React website that presents the results
 and lets visitors re-run the analysis in their browser.
 
+**Author:** Ryan Bantu
+
 **Data:** Leigh, Shonagh (2024). "Same and Opposite Sex Harassment dataset." Mendeley Data, V1.
 doi: [10.17632/vbx69szjng.1](https://doi.org/10.17632/vbx69szjng.1). Licensed CC BY 4.0.
 
