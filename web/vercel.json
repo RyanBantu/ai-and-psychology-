@@ -1,0 +1,6 @@
+{
+  "installCommand": "if [ -d web ]; then cd web; fi && npm install",
+  "buildCommand": "if [ -d web ]; then cd web && npm run build; else npm run build -- --outDir web/dist; fi",
+  "outputDirectory": "web/dist",
+  "framework": null
+}
