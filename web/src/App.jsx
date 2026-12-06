@@ -69,6 +69,7 @@ export default function App() {
             change that link.
           </p>
           <div className="byline">
+            <span><strong>By</strong> Ryan Bantu</span>
             <span><strong>Data</strong> Leigh (2024), <a href={DOI}>Mendeley Data</a></span>
             <span><strong>Sample</strong> {d.n_men} men, aged {d.age_min}–{d.age_max}, UK</span>
             <span><strong>Method</strong> OLS with interaction, HC3 SEs</span>
@@ -340,6 +341,7 @@ export default function App() {
         </div>
 
         <footer className="col">
+          <p>Analysis and website by <strong style={{ color: 'var(--ink-2)', fontWeight: 500 }}>Ryan Bantu</strong>.</p>
           <p><strong style={{ color: 'var(--ink-2)', fontWeight: 500 }}>Data source</strong></p>
           <p className="cite">
             Leigh, Shonagh (2024). “Same and Opposite Sex Harassment dataset.” Mendeley Data, V1.{' '}
